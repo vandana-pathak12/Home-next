@@ -31,3 +31,16 @@
 .testimonial-card h4 {
   color: #0f172a;
 }
+@media (max-width:768px){
+
+.testimonial-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.testimonial-card{
+    width:100%;
+    max-width:350px;
+}
+
+}

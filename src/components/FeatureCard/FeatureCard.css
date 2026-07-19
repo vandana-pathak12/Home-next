@@ -20,3 +20,22 @@
   color: #555;
   line-height: 1.6;
 }
+
+.features-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.feature-card {
+  width: 250px;
+}
+
+@media (max-width:768px) {
+
+  .feature-card {
+    width: 100%;
+  }
+
+}

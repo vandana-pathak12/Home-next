@@ -38,3 +38,24 @@
   color: white;
   cursor: pointer;
 }
+
+@media (max-width: 768px) {
+
+  .hero {
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero button {
+    width: 100%;
+    max-width: 250px;
+  }
+}
