@@ -15,7 +15,7 @@
 }
 
 .hero-content h1 {
-   font-size: 55px;
+  font-size: 55px;
   margin-bottom: 20px;
   color: white;
 }
@@ -28,34 +28,46 @@
   line-height: 1.7;
 }
 
-.hero-content button {
+/* Hero Button */
+.hero-btn {
+  display: inline-block;
   margin-top: 30px;
   padding: 15px 35px;
   font-size: 18px;
-  border: none;
+  font-weight: 600;
+  text-decoration: none;
   border-radius: 6px;
   background: #38bdf8;
   color: white;
+  transition: all 0.3s ease;
   cursor: pointer;
+}
+
+.hero-btn:hover {
+  background: #0ea5e9;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
 }
 
 @media (max-width: 768px) {
 
   .hero {
-    padding: 60px 20px;
+    height: auto;
+    padding: 80px 20px;
     text-align: center;
   }
 
-  .hero h1 {
+  .hero-content h1 {
     font-size: 2rem;
   }
 
-  .hero p {
+  .hero-content p {
     font-size: 1rem;
+    width: 100%;
   }
 
-  .hero button {
-    width: 100%;
-    max-width: 250px;
+  .hero-btn {
+    font-size: 16px;
+    padding: 14px 28px;
   }
 }
