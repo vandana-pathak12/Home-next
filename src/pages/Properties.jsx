@@ -5,6 +5,8 @@ import PropertyCard from "../components/PropertyCard/PropertyCard";
 import properties from "../data/properties";
 import testimonials from "../data/testimonials";
 import Testimonial from "../components/Testimonial/Testimonial";
+import faq from "../data/faq";
+import FAQ from "../components/FAQ/FAQ";
 
 function Properties() {
 
@@ -57,6 +59,17 @@ function Properties() {
       />
     ))}
   </div>
+</section>
+<section className="faq-section">
+  <h2>Frequently Asked Questions</h2>
+
+  {faq.map((item) => (
+    <FAQ
+      key={item.id}
+      question={item.question}
+      answer={item.answer}
+    />
+  ))}
 </section>
 
       <Footer />
