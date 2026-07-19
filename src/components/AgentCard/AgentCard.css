@@ -1,0 +1,28 @@
+.agent-card {
+  width: 280px;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.agent-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.agent-card h3 {
+  margin-top: 15px;
+}
+
+.agent-card h4 {
+  color: #2563eb;
+  margin: 10px 0;
+}
+
+.agent-card p {
+  color: #555;
+}

@@ -106,6 +106,80 @@
   margin-top: -8px;
   margin-bottom: 10px;
 }
+.about-page {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.about-page h1 {
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+.about-page p {
+  font-size: 18px;
+  color: #555;
+}
+
+.mission-section {
+  padding: 60px 10%;
+  background: #f8fafc;
+}
+
+.mission-section h2 {
+  margin-top: 20px;
+  color: #0f172a;
+}
+
+.mission-section p {
+  margin-top: 10px;
+  line-height: 1.8;
+  color: #555;
+}
+.agents-section {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.agents-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+.timeline-section {
+  padding: 60px 10%;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.timeline-item {
+  border-left: 4px solid #2563eb;
+  padding: 20px;
+  margin: 20px 0;
+  text-align: left;
+  background: white;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-item h3 {
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+.timeline-item h4 {
+  margin-bottom: 10px;
+}
+
+.timeline-item p {
+  color: #555;
+}
 @media (max-width: 768px) {
   .properties-container {
     grid-template-columns: 1fr;
