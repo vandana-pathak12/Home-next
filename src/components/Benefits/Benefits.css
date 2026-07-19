@@ -1,0 +1,21 @@
+.benefits {
+  padding: 70px 10%;
+  background-color: #f8f9fa;
+}
+
+.benefits h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.benefits-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+@media (max-width: 768px) {
+  .benefits-container {
+    grid-template-columns: 1fr;
+  }
+}

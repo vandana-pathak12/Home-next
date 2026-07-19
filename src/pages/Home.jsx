@@ -3,6 +3,8 @@ import Hero from "../components/Hero/Hero";
 import Footer from "../components/Footer/Footer";
 import features from "../data/features";
 import FeatureCard from "../components/FeatureCard/FeatureCard";
+import Benefits from "../components/Benefits/Benefits";
+
 
 function Home() {
   return (
