@@ -1,0 +1,19 @@
+.success-message {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #e6ffed;
+  border: 2px solid #28a745;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.success-message h2 {
+  color: #28a745;
+  margin-bottom: 15px;
+}
+
+.success-message p {
+  color: #333;
+  margin: 8px 0;
+}

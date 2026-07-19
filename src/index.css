@@ -53,6 +53,59 @@
 .filter-buttons button:hover {
   background-color: #38bdf8;
 }
+
+.contact-page {
+  padding: 60px 10%;
+}
+
+.contact-page h1,
+.contact-page p {
+  text-align: center;
+}
+
+.contact-form {
+  max-width: 700px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.radio-group,
+.checkbox-group {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.buttons button {
+  padding: 12px 25px;
+  border: none;
+  background: #0f172a;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: -8px;
+  margin-bottom: 10px;
+}
 @media (max-width: 768px) {
   .properties-container {
     grid-template-columns: 1fr;
